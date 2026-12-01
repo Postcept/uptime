@@ -1,7 +1,7 @@
 {
- "checkpoint_digest": "789a144bb831f445daeb3431ae1e611bb0c762bf2d9edfcabeaeb73dfa3480eb",
+ "checkpoint_digest": "a9ed04e1fd8db2d727699a147e7d89daa67c4fb5c818a2d5c115f896e753c4ed",
  "tree_size": 1,
  "root_hash": "1572f6f16404e1dd866300803c8bdd8681c38850fa0c543009f2b58d29339caf",
- "rekor_log_index": "4193754087",
- "bundle": "witness/2026-12/1-789a144bb831f445daeb3431ae1e611bb0c762bf2d9edfcabeaeb73dfa3480eb.bundle.json"
+ "rekor_log_index": "4204107264",
+ "bundle": "witness/2026-12/1-a9ed04e1fd8db2d727699a147e7d89daa67c4fb5c818a2d5c115f896e753c4ed.bundle.json"
 }
