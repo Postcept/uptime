@@ -52,3 +52,6 @@
 {"ts":"2026-12-09T02:40:21Z","endpoint":"readyz","status":200,"ms":326}
 {"ts":"2026-12-09T02:40:21Z","endpoint":"v1/signing-key","status":200,"ms":226}
 {"ts":"2026-12-09T02:40:21Z","endpoint":"v1/transparency/sth","status":200,"ms":218}
+{"ts":"2026-12-09T15:33:42Z","endpoint":"readyz","status":200,"ms":338}
+{"ts":"2026-12-09T15:33:42Z","endpoint":"v1/signing-key","status":200,"ms":725}
+{"ts":"2026-12-09T15:33:42Z","endpoint":"v1/transparency/sth","status":200,"ms":-253}
