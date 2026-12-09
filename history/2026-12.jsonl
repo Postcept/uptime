@@ -49,3 +49,6 @@
 {"ts":"2026-12-08T17:03:29Z","endpoint":"readyz","status":200,"ms":227}
 {"ts":"2026-12-08T17:03:29Z","endpoint":"v1/signing-key","status":200,"ms":1037}
 {"ts":"2026-12-08T17:03:29Z","endpoint":"v1/transparency/sth","status":200,"ms":183}
+{"ts":"2026-12-09T02:40:21Z","endpoint":"readyz","status":200,"ms":326}
+{"ts":"2026-12-09T02:40:21Z","endpoint":"v1/signing-key","status":200,"ms":226}
+{"ts":"2026-12-09T02:40:21Z","endpoint":"v1/transparency/sth","status":200,"ms":218}
