@@ -70,3 +70,6 @@
 {"ts":"2026-12-12T20:11:43Z","endpoint":"readyz","status":200,"ms":277}
 {"ts":"2026-12-12T20:11:43Z","endpoint":"v1/signing-key","status":200,"ms":215}
 {"ts":"2026-12-12T20:11:43Z","endpoint":"v1/transparency/sth","status":200,"ms":1054}
+{"ts":"2026-12-13T08:41:42Z","endpoint":"readyz","status":200,"ms":339}
+{"ts":"2026-12-13T08:41:42Z","endpoint":"v1/signing-key","status":200,"ms":172}
+{"ts":"2026-12-13T08:41:42Z","endpoint":"v1/transparency/sth","status":200,"ms":446}
