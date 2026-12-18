@@ -112,3 +112,6 @@
 {"ts":"2026-12-18T12:29:19Z","endpoint":"readyz","status":200,"ms":304}
 {"ts":"2026-12-18T12:29:19Z","endpoint":"v1/signing-key","status":200,"ms":206}
 {"ts":"2026-12-18T12:29:19Z","endpoint":"v1/transparency/sth","status":200,"ms":238}
+{"ts":"2026-12-18T17:50:57Z","endpoint":"readyz","status":200,"ms":306}
+{"ts":"2026-12-18T17:50:57Z","endpoint":"v1/signing-key","status":200,"ms":226}
+{"ts":"2026-12-18T17:50:57Z","endpoint":"v1/transparency/sth","status":200,"ms":244}
