@@ -16,3 +16,6 @@
 {"ts":"2027-01-02T10:07:10Z","endpoint":"readyz","status":200,"ms":247}
 {"ts":"2027-01-02T10:07:10Z","endpoint":"v1/signing-key","status":200,"ms":172}
 {"ts":"2027-01-02T10:07:10Z","endpoint":"v1/transparency/sth","status":200,"ms":176}
+{"ts":"2027-01-02T16:56:01Z","endpoint":"readyz","status":200,"ms":219}
+{"ts":"2027-01-02T16:56:01Z","endpoint":"v1/signing-key","status":200,"ms":172}
+{"ts":"2027-01-02T16:56:01Z","endpoint":"v1/transparency/sth","status":200,"ms":180}
